@@ -1,0 +1,120 @@
+{
+  "policy_type": "flowmatch_delta",
+  "checkpoint_format": 3,
+  "expected_model_config": {
+    "image_size": 224,
+    "patch_size": 16,
+    "vision_backbone": "siglip",
+    "vision_model_path": "weights/siglip-base-patch16-224",
+    "vision_pretrained": true,
+    "vision_trainable_layers": -1,
+    "vision_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "cameras": [
+      "side",
+      "top",
+      "wrist1",
+      "wrist2"
+    ],
+    "vision_width": 768,
+    "vision_depth": 12,
+    "vision_heads": 12,
+    "action_width": 256,
+    "action_depth": 6,
+    "action_heads": 8,
+    "state_dim": 8,
+    "action_dim": 8,
+    "horizon": 16,
+    "n_action_steps": 4,
+    "num_tasks": 10,
+    "flow_steps": 10
+  },
+  "action_representation": "measured_anchor_relative_q7_open_fraction",
+  "anchor": "measured_q_at_source_observation",
+  "native_output": "absolute q7 radians + normalized gPO",
+  "camera_map": {
+    "side": "observation.images.camera.cam3.rgb",
+    "top": "observation.images.camera.cam4.rgb",
+    "wrist1": "observation.images.camera.cam1.rgb",
+    "wrist2": "observation.images.camera.cam2.rgb"
+  },
+  "mapping_from_checkpoint_required": true,
+  "stats_from_each_actual_checkpoint_required": true,
+  "task_count": 10,
+  "default_task_id": null,
+  "train_windows": 60218,
+  "validation_windows": 5998,
+  "trajectory_split": [
+    92,
+    11
+  ],
+  "nominal_filter_deg": 10,
+  "physical_tool_calibration_confirmed": false,
+  "training_profile": {
+    "epochs": 20,
+    "batch_size": 4,
+    "accumulation": 4,
+    "workers": 2,
+    "seed": 42,
+    "action_lr": 0.0001,
+    "vision_lr": 3e-06,
+    "warmup_epochs": 0.1,
+    "min_lr_ratio": 0.1,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "ema_max_decay": 0.9999,
+    "precision": "float32",
+    "validation_samples_per_episode": 32,
+    "validation_seeds": [
+      101,
+      202,
+      303
+    ]
+  },
+  "user_reported_completion": {
+    "steps": 75280,
+    "seen_samples": 1204360,
+    "epochs": 20
+  },
+  "new_trained_weights_downloaded_and_inspected_locally": true,
+  "actual_weight_bundle_ids": {
+    "best_action": "854e1032b9bad4301634522441a9d440543c81556e2fd76d4ee3bb68a22b364c",
+    "best_ema": "32b6f808201d8aa376ea80818857d2694f7453fd56b5905f7220e2035ba29e18",
+    "final": "3ba9c218e79b5afd3d1e833e84744ecc1e7176d7a4950f5f85ad585886b3f711"
+  },
+  "closed_loop_performance_verified": false,
+  "source_branch_base": "dfd1da26b4aa20ad56d4e65ade354d8e3a2170a3",
+  "actual_checkpoint_steps": {
+    "best_action": 67752,
+    "best_ema": 75280,
+    "final": 75280
+  },
+  "actual_model_config": {
+    "image_size": 224,
+    "patch_size": 16,
+    "vision_backbone": "siglip",
+    "vision_model_path": "weights/siglip-base-patch16-224",
+    "vision_pretrained": true,
+    "vision_trainable_layers": -1,
+    "vision_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "cameras": [
+      "side",
+      "top",
+      "wrist1",
+      "wrist2"
+    ],
+    "vision_width": 768,
+    "vision_depth": 12,
+    "vision_heads": 12,
+    "action_width": 256,
+    "action_depth": 6,
+    "action_heads": 8,
+    "state_dim": 8,
+    "action_dim": 8,
+    "horizon": 16,
+    "n_action_steps": 4,
+    "num_tasks": 10,
+    "flow_steps": 10
+  },
+  "generated_actions_offline_evaluated": true,
+  "actual_closed_loop_performance_verified": false
+}

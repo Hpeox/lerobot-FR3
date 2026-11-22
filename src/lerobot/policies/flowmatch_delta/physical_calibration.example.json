@@ -1,0 +1,24 @@
+{
+  "threshold_deg": 10.0,
+  "tool_axis": [0.0, 0.0, 1.0],
+  "downward": [0.0, 0.0, -1.0],
+  "flange_to_ee": null,
+  "tool_axis_confirmed": false,
+  "base_direction_confirmed": false,
+  "nuc_version_confirmed": false,
+  "controller_parameters_confirmed": false,
+  "calibration_source": "",
+  "joint_envelope_rad": 0.1,
+  "max_velocity": [0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3],
+  "max_acceleration": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+  "max_jerk": [10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0],
+  "position_gain_per_s": 3.0,
+  "mechanical_margin_rad": 0.001,
+  "max_command_age_s": 0.25,
+  "max_tick_gap_s": 0.1,
+  "nominal_dt": 0.03333333333333333,
+  "solver_budget_s": 0.005,
+  "max_solver_iterations": 20,
+  "path_validation_hz": 1000.0
+}
+
